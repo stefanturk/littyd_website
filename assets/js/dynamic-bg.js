@@ -2,7 +2,8 @@
   var bg = document.getElementById('bg');
   if (!bg) return;
 
-  var files = ['image1.jpg', 'image3.jpg', 'image4.jpg', 'image13.jpg', 'image18.jpg'];
+  var files = ['image1.jpg', 'image3.jpg', 'image4.jpg', 'image13.jpg', 'image18.jpg',
+               'rickshaw1.jpg', 'rickshaw2.jpg', 'rickshaw3.jpg', 'rickshaw4.jpg', 'rickshaw5.jpg'];
 
   // Fisher-Yates shuffle, pick 4
   for (var i = files.length - 1; i > 0; i--) {
